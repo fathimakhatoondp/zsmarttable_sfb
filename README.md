@@ -39,4 +39,16 @@ An SAP Fiori application.
 
 1. Active NodeJS LTS (Long Term Support) version and associated supported NPM version.  (See https://nodejs.org)
 
+## Application Output
 
+### Initial View
+![InitialView](docs/output_screens/SFB-ST-No_M_Table-InitialView.png)
+
+### SFB ST Column selection as no m table
+![ChooseColumns](docs/output_screens/SFB-ST-ChooseColumns-BeforeGO.png)
+
+### Table rendered after clicking GO
+![TableData](docs/output_screens/SFB-ST-AfterGO.png)
+
+### Custom Filter filters data automatically
+![CustomFilter](docs/output_screens/SFB-ST-AutoCustomFiler-AS_NO_MTABLE.png)
